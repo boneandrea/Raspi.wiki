@@ -1,1 +1,3 @@
-Welcome to the Raspi wiki!
+# What
+- 電光掲示板で遊ぶ
+- 家庭内で多少役立つものにする
